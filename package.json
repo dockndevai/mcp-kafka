@@ -1,7 +1,7 @@
 {
   "name": "@dockndevai/mcp-kafka",
   "mcpName": "io.github.dockndevai/mcp-kafka",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Model Context Protocol server for Apache Kafka — monitor and manage clusters, topics, and consumer groups with security modes and access-control flags.",
   "type": "module",
   "license": "MIT",
@@ -48,9 +48,9 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.5.0",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
